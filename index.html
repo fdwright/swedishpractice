@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Swedish practice</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="description" content="Learn Swedish from beginner level with short lessons." />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#15181d" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="home" class="mid">
+        <h1 id="theme"></h1>
+        <p class="dim" id="sum"></p>
+        <button class="go" id="start">Start</button>
+        <button class="link" id="review" hidden></button>
+        <button class="link" id="toWords">Words and progress</button>
+        <p class="dim" id="note" role="status"></p>
+      </section>
+
+      <section id="run" hidden>
+        <div class="top">
+          <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+          <button class="x" id="quit" aria-label="End session">×</button>
+        </div>
+        <div class="mid" id="task"></div>
+      </section>
+
+      <section id="done" class="mid" hidden>
+        <span class="dot done big" id="doneI" aria-hidden="true"></span>
+        <h1 id="doneT">Done</h1>
+        <p id="doneS"></p>
+        <p class="dim" id="doneM"></p>
+        <div class="row">
+          <button class="go" id="again">Another session</button><button id="stop">Finish</button>
+        </div>
+      </section>
+
+      <section id="words" hidden>
+        <button class="link" id="back">Back</button>
+        <div id="stat"></div>
+        <details id="move">
+          <summary>Back up or move progress</summary>
+          <button id="copy">Copy my code</button>
+          <div class="restore">
+            <input
+              id="code"
+              placeholder="Paste a code"
+              aria-label="Progress code"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button id="restore">Restore</button>
+          </div>
+          <p class="en" id="moved" role="status"></p>
+        </details>
+        <div id="list"></div>
+      </section>
+    </main>
+    <script src="data/words.js"></script>
+    <script src="data/lessons.js"></script>
+    <script src="data/dialogues.js"></script>
+    <script src="data/texts.js"></script>
+    <script src="data/tasks.js"></script>
+    <script src="data/path.js"></script>
+    <script src="js/content.js"></script>
+    <script src="js/progress.js"></script>
+    <script src="js/backup.js"></script>
+    <script src="js/speech.js"></script>
+    <script src="js/answers.js"></script>
+    <script src="js/session.js"></script>
+    <script src="js/exercises.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/offline.js"></script>
+  </body>
+</html>
